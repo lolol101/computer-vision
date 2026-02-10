@@ -5,3 +5,5 @@
 |:-:|:-------------------------------------------------------:|:--------------------------:|:--------------------------:|
 | 1 | PyTorch Basics. Neural Network Training.                | [notebook_01.ipynb](notebooks/notebook_01.ipynb) |[homework_01.ipynb](homeworks/homework_01.ipynb) |
 | 2 | Fully connected neural networks. Regularization methods.| [notebook_02.ipynb](notebooks/notebook_02.ipynb) |[homework_02.ipynb](homeworks/homework_02.ipynb) |
+| 3 | Сверточные нейронные сети. AlexNet, VGG архитектуры.| [notebook_03.ipynb](notebooks/notebook_03.ipynb) |[homework_03.ipynb](homeworks/homework_03.ipynb) |
+
