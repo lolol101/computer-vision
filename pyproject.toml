@@ -3,7 +3,8 @@ name = "computer-vision"
 version = "0.1.0"
 description = "Computer Vision Course"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
+
 dependencies = [
     "debugpy>=1.8.19",
     "gdown>=5.2.0",
@@ -17,11 +18,12 @@ dependencies = [
     "rootutils>=1.0.7",
     "scipy>=1.17.0",
     "seaborn>=0.13.2",
+    "setuptools<81.0.0",
     "tensorboard>=2.20.0",
     "torch>=2.9.1",
-    "torch-tb-profiler>=0.4.3",
     "torchinfo>=1.8.0",
     "torchmetrics>=1.8.2",
     "torchvision>=0.24.1",
     "tqdm>=4.67.1",
 ]
+
